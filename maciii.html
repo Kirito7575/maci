@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Maca Qesh BUFIII �❤️</title>
+<style>
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #ffeedd;
+  font-family: Arial, sans-serif;
+  flex-direction: column;
+}
+.mace {
+  font-size: 150px;
+  cursor: pointer;
+  animation: tada 2s infinite;
+}
+@keyframes tada {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-10deg) scale(1.1); }
+  50% { transform: rotate(10deg) scale(1.1); }
+  75% { transform: rotate(-10deg) scale(1.1); }
+}
+.zemer {
+  font-size: 64px;
+  color: red;
+  margin-top: 20px;
+  opacity: 0;
+  transition: opacity 0.5s, transform 0.5s;
+  transform: scale(0.5);
+}
+.zemer.show {
+  opacity: 1;
+  transform: scale(1);
+}
+.mesazh {
+  font-size: 32px;
+  color: #ff3366;
+  margin-top: 10px;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.mesazh.show {
+  opacity: 1;
+}
+</style>
+</head>
+<body>
+
+<div class="mace" id="mace">😺</div>
+<div class="zemer" id="zemer">❤️</div>
+<div class="mesazh" id="mesazh">QESH BUFIII!</div>
+
+<script>
+const mace = document.getElementById("mace");
+const zemer = document.getElementById("zemer");
+const mesazh = document.getElementById("mesazh");
+
+mace.addEventListener("click", () => {
+  zemer.classList.add("show");
+  mesazh.classList.add("show");
+  
+  setTimeout(() => {
+    zemer.classList.remove("show");
+    mesazh.classList.remove("show");
+  }, 2000);
+});
+</script>
+
+</body>
+</html>
